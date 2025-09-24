@@ -1,0 +1,1 @@
+{"version":3,"file":"ExternalWheaterApi.d.ts","sourceRoot":"","sources":["../../../src/adapter/clases/ExternalWheaterApi.ts"],"names":[],"mappings":"AAAA,qBAAa,kBAAkB;IACpB,YAAY,CAAC,OAAO,EAAE;QAAC,QAAQ,EAAC,MAAM,CAAA;KAAC,GAAG;QAAC,WAAW,EAAE,MAAM,CAAC;QAAC,IAAI,EAAE,MAAM,CAAA;KAAC;CAIvF"}

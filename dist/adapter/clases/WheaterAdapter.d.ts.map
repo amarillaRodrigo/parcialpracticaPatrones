@@ -1,0 +1,1 @@
+{"version":3,"file":"WheaterAdapter.d.ts","sourceRoot":"","sources":["../../../src/adapter/clases/WheaterAdapter.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,eAAe,EAAE,MAAM,+BAA+B,CAAC;AAChE,OAAO,EAAE,kBAAkB,EAAE,MAAM,sBAAsB,CAAC;AAE1D,qBAAa,cAAe,YAAW,eAAe;IAClD,OAAO,CAAC,WAAW,CAAoB;gBAE3B,WAAW,EAAE,kBAAkB;IAI3C,cAAc,CAAC,IAAI,EAAE,MAAM,GAAG,MAAM;CAUvC"}

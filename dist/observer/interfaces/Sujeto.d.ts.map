@@ -1,0 +1,1 @@
+{"version":3,"file":"Sujeto.d.ts","sourceRoot":"","sources":["../../../src/observer/interfaces/Sujeto.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,UAAU,EAAE,MAAM,0BAA0B,CAAC;AAEtD,MAAM,WAAW,MAAM;IACnB,mBAAmB,CAAC,GAAG,EAAE,UAAU,GAAG,IAAI,CAAC;IAC3C,kBAAkB,CAAC,GAAG,EAAE,UAAU,GAAG,IAAI,CAAC;IAC1C,qBAAqB,IAAI,IAAI,CAAC;CACjC"}

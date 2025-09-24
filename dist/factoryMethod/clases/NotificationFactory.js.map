@@ -1,0 +1,1 @@
+{"version":3,"file":"NotificationFactory.js","sourceRoot":"","sources":["../../../src/factoryMethod/clases/NotificationFactory.ts"],"names":[],"mappings":";;;AAEA,MAAsB,mBAAmB;IAG9B,gBAAgB,CAAC,OAAc;QAClC,MAAM,YAAY,GAAG,IAAI,CAAC,kBAAkB,EAAE,CAAA;QAC9C,YAAY,CAAC,MAAM,CAAC,OAAO,CAAC,CAAA;IAChC,CAAC;CACJ;AAPD,kDAOC"}

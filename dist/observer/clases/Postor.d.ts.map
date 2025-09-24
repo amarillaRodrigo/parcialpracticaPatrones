@@ -1,0 +1,1 @@
+{"version":3,"file":"Postor.d.ts","sourceRoot":"","sources":["../../../src/observer/clases/Postor.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,UAAU,EAAE,MAAM,0BAA0B,CAAA;AAErD,qBAAa,MAAO,YAAW,UAAU;IACrC,OAAO,CAAC,MAAM,CAAQ;gBAEV,MAAM,EAAE,MAAM;IAI1B,UAAU,CAAC,WAAW,EAAE,MAAM,GAAG,IAAI;CAIxC"}
